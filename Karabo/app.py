@@ -7,7 +7,7 @@ import streamlit as st
 
 st.set_page_config(
     page_title="Karabo Mathebula | Portfolio",
-    page_icon="KM",
+    page_icon="KARABO M",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -19,6 +19,7 @@ st.set_page_config(
 NAME = "Karabo Mathebula"
 LOCATION = "South Africa"
 EMAIL = "Kmathebula748@gmail.com"
+PHONE = '0769008162'
 
 BIO = """
 I am a Computer Information Systems graduate from the
@@ -439,21 +440,26 @@ elif page == "Contact":
     data analytics and technology.
     """)
 
-    st.markdown("### Contact Information")
+st.markdown("### Contact Information")
 
-    st.write(f"**Name:** {NAME}")
-    st.write(f"**Location:** {LOCATION}")
-    st.write(f"**Email:** {EMAIL}")
+st.write(f"**Name:** {NAME}")
+st.write(f"**Location:** {LOCATION}")
+st.write(f"**Email:** {EMAIL}")
 
-    st.link_button(
-        "Send me an email",
-        f"mailto:{EMAIL}",
-        use_container_width=True
-    )
+st.markdown(
+    f"**Number:** <a href='tel:{PHONE}'>{PHONE}</a>",
+    unsafe_allow_html=True
+)
 
-    st.divider()
+st.link_button(
+    "Send me an email",
+    f"mailto:{EMAIL}",
+    use_container_width=True
+)
 
-    st.write("I look forward to connecting with you.")
+st.divider()
+
+st.write("I look forward to connecting with you.")
 
 # ==========================================
 # FOOTER
